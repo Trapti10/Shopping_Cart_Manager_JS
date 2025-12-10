@@ -90,7 +90,7 @@ cartDisplay.addEventListener("click",(e)=>{
         if(qnty>5){
             bulkBadge.classList.add("bulkBadge");
             bulkBadge.style.color = "red";
-            bulkBadge.style.marginLeft = '8px';
+            bulkBadge.style.marginLeft = '2px';
             qntyElem.after(bulkBadge)
         }
     }
